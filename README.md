@@ -1,7 +1,7 @@
 # 👋 Andrew Ambuka | @isMbumbu
 ### Full-Stack Developer | Cloud & DevOps Enthusiast ☁️
 
-I’m a **Web & Mobile Developer** passionate about building scalable, reliable, and user-friendly applications.
+I’m a **Software Engineer** passionate about building scalable, reliable, and user-friendly applications.
 
 Currently deepening my expertise in **Docker, Kubernetes, cloud deployment, and DevOps**, with a focus on building production-ready systems.
 
